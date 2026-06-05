@@ -1,0 +1,84 @@
+{
+  "users": [
+    {
+      "id": "user_superadmin_01",
+      "firstName": "Super",
+      "lastName": "Admin",
+      "email": "admin@hms.com",
+      "passwordHash": "$2b$10$pA1gkbfHu0b1kpDsmYhhYO.H4rRrwCLwEom.7CtG2W0XJHJaRbIRC",
+      "role": "SUPER_ADMIN",
+      "isActive": true,
+      "mustResetPassword": false,
+      "createdAt": "2026-04-12T14:49:28.636Z"
+    },
+    {
+      "id": "user_doctor_01",
+      "firstName": "John",
+      "lastName": "Smith",
+      "email": "doctor@hms.com",
+      "passwordHash": "$2b$10$pA1gkbfHu0b1kpDsmYhhYOcTPeNjr2JA.yYgE5Pnf9qAzn1pnd6xO",
+      "role": "DOCTOR",
+      "isActive": true,
+      "mustResetPassword": false,
+      "createdAt": "2026-04-12T14:49:28.637Z"
+    },
+    {
+      "id": "use_1776599360431_59bxm",
+      "createdAt": "2026-04-19T11:49:20.431Z",
+      "firstName": "Abdimalik ",
+      "lastName": "Hassan",
+      "email": "malka4us@gmail.com",
+      "passwordHash": "$2b$10$1fPynWuhHSs1rqGney90D.mgeEsUPGzgXdTukfXp7wgvb8AgCv3fO",
+      "role": "DOCTOR",
+      "isActive": true,
+      "mustResetPassword": true
+    },
+    {
+      "id": "use_1776599399652_jpzbf",
+      "createdAt": "2026-04-19T11:49:59.653Z",
+      "firstName": "abdimalik",
+      "lastName": "Ahmed",
+      "email": "abdimalikruberryjr@gmail.com",
+      "passwordHash": "$2b$10$npgxTZXSeHkqXGp4Yu0hQeX2jCXNT6cOwovEyvTyIEjpdEwhvXEZ6",
+      "role": "DOCTOR",
+      "isActive": true,
+      "mustResetPassword": true
+    },
+    {
+      "id": "use_1776608717775_6l5kt",
+      "createdAt": "2026-04-19T14:25:17.775Z",
+      "firstName": "Abdimalik",
+      "lastName": "Ahmed",
+      "email": "abdimalikruberryjr@gmali.com",
+      "passwordHash": "$2b$10$8U9y5EEZIVGi7wIo2/9qX..jv7aI1SZueHP6i6KIUbgmMqywdGrCS",
+      "role": "DOCTOR",
+      "isActive": true,
+      "mustResetPassword": true
+    }
+  ],
+  "invitations": [
+    {
+      "id": "inv_1776608717781_t12qh",
+      "createdAt": "2026-04-19T14:25:17.781Z",
+      "email": "abdimalikruberryjr@gmali.com",
+      "role": "DOCTOR",
+      "token": "b45d1adda571eaa00cc61ea15eaa103fe19985226d11740127016b63ce6dd093",
+      "expiresAt": "2026-04-26T14:25:17.253Z",
+      "used": false,
+      "invitedById": "cmo4vz2k0000n14e718krd805",
+      "userId": "use_1776608717775_6l5kt"
+    }
+  ],
+  "patients": [],
+  "appointments": [],
+  "doctors": [
+    {
+      "id": "doc_01",
+      "userId": "user_doctor_01",
+      "specialization": "General Medicine",
+      "licenseNumber": "LIC-123456",
+      "consultationFee": "50.00"
+    }
+  ],
+  "auditLogs": []
+}

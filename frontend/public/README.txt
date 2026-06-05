@@ -1,0 +1,1 @@
+HMS public assets placeholder.
